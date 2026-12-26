@@ -13,5 +13,8 @@ SAP ABAP report for patient billing details
 - LOOP AT ... WHERE
 - WRITE and ULINE formatting
 
+## Output
+![Output](Output.jpg)
+
 ## Author
 Lakshmi
